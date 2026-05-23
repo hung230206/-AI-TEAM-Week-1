@@ -1,0 +1,22 @@
+SURVIVAL KIT - TUẦN 1
+1. Lệnh Terminal cài đặt conda
+Luôn kiểm tra xem terminal có chữ (tên môi trường ảo) ở đầu dòng không. Nếu không, gõ:
+# 1. Kích hoạt môi trường
+conda activate [tên]
+
+# 2. cài đặt numpy, pandas, matplotlib, scikit-learn
+conda install numpy pandas matplotlib scikit-learn -y
+
+
+2. Cấu trúc Code
+Các lệnh đọc file và chạy model
+Đọc file csv:
+df = pd.read_csv(‘ten file hoac duong dan')
+A = np.array([[7,4]]) -> Tạo A = mảng 1 chiều có 2 giá trị 7, 4
+Load: df = pd.read_csv('file.csv')
+Split: X = df[['feature1', 'feature2']].values và y = df['label'].values 
+Train: model.fit(X, y) (phải gán model = tên model cần sd trước)
+Predict: model.predict([[gia_tri_moi]])
+
+
+
